@@ -1,0 +1,38 @@
+body{
+    background-color: aliceblue
+}
+header{
+    background-color: #4567b1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: 700;
+}
+nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+.section{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px;
+}
+h2{
+    color: darkblue;
+}
+.footer{
+    background-color: burlywood;
+    text-align: center;
+    padding: 20px;
+}
+footer p{
+    color: rgb(162, 10, 10);
+    font-size: 15px;
+}
