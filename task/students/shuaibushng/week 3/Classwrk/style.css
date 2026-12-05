@@ -1,0 +1,13 @@
+ol{
+    background-color: darkgray;
+}
+.favorite{
+    color: blue;
+    font-weight: 700;
+}
+span{
+    background-color: yellow;
+}
+li:hover{
+    color: red;
+}
