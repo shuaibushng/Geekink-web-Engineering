@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+    font-size: 1rem;
+}
+.card{
+    background-color: #faebd7;
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    height: 30vh;
+ } 
+.card2{
+     background-color: rgb(38, 181, 107);
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    height: 30vh;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.card3{
+    background-color: rgba(93, 179, 218, 0.5);
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    height: 30vh;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.card4{
+    background-color: red;
+     width: 100%;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    height: 30vh;
+    margin-top: 0%;
+    margin-bottom: 5px;
+}

@@ -1,0 +1,16 @@
+li{
+    display: inline-block;
+}
+div{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    box-shadow: 0 0 5px red;
+    border-radius: 5px;
+}
+span{
+    position: absolute;
+    font-size:xx-small;
+    padding-left: 75px;
+}
